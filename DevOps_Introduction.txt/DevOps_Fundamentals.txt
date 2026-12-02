@@ -1,0 +1,15 @@
+Devops : Dev + Oper + Sec 
+
+DevOps: Its a methodology or practice that is used to deliver fast delivery.
+
+Core Components of DevOps:
+Git/Bitbucket
+Jenkins/Gitlab
+Docker
+Kubernetes
+Terraform
+Ansible
+Grafana,Promethues
+Cloud i.e AWS, Azure
+
+
