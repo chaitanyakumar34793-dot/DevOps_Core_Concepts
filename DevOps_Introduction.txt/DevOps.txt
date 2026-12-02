@@ -1,0 +1,23 @@
+DevOps  Fundamentals:
+
+DevOps stands for Development + Operations + Security + Cloud
+
+So DevOps is a cultutre that needs to master communication, collaboration not just learning tools and commands.
+
+To get Started with DevOps:
+
+1. Linux : You should atleast know about the OS, basic networking, ip address, subnet, gateway, user creation, checking
+           respurces i.e. CPU, RAM, Disk usage, Disk expansion, systemd and many more.
+
+2. Git   : Git is ovious the basic and the first thing that a DevOps professonal should know, but any one 
+            working in the IT. VCS is the fundamental thing that you should must know before moving forward.
+
+3. Python : Python is must for scripting you must know this to communicate between the tools.
+
+4. Bash   : It needs whne you are automating anything like creating server performance script and any 
+            automation script.
+
+5. Docker  : It comes in the picture when you need to host an application.
+
+6. K8s    : It is the shipping platform that manages the containers.
+
