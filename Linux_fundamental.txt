@@ -1,0 +1,1 @@
+Linux: Linux is OS that is used for application Development and its full of commands.
