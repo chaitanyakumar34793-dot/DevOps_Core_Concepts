@@ -1,1 +1,13 @@
 Linux: Linux is OS that is used for application Development and its full of commands.
+
+Linux combines of multiple levels: OS level, Kernel level, CLI,
+
+It cotains multiple spaces i.e user space and kernel space.
+
+User Space Basically contains the CLI or the GUI through which the end user interact with the machine.
+
+Kernal Space / System Space represents the underlying running os,process, systemd that runs the machine and excecute
+the tak
+
+some basic commands are : mkdir, cd, hostname,time, date, ps, ps -ef, ps aux, useradd, chmod, sudo etc
+
